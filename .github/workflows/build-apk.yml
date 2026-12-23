@@ -1,3 +1,7 @@
+      - name: Use Maven mirror
+        working-directory: MagicOS-Full-Code/android-app
+        run: |
+          sed -i 's|mavenCentral()|maven("https://maven-central.storage-download.googleapis.com/maven2/")\n        mavenCentral()|' settings.gradle.kts
 name: Build APK
 
 on:
